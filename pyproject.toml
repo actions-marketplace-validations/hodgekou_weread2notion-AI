@@ -8,26 +8,29 @@ version = "2.0.0"
 description = "Sync your WeRead bookshelf, progress, highlights, notes, and reading statistics to Notion."
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = {text = "GPL-3.0-only"}
 authors = [{name = "hodgekou"}]
 keywords = ["weread", "wechat-reading", "notion", "reading-notes", "github-actions"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
-  "License :: OSI Approved :: MIT License",
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
 ]
 dependencies = [
   "requests",
   "notion-client",
+  "httpx",
   "python-dotenv",
 ]
 
 [project.urls]
 Homepage = "https://github.com/hodgekou/weread2notion-AI"
-Documentation = "https://github.com/hodgekou/weread2notion-AI#readme"
+Documentation = "https://hodgekou.github.io/weread2notion-AI/guide.html"
 Issues = "https://github.com/hodgekou/weread2notion-AI/issues"
 Template = "https://app.notion.com/p/wph/Template-3a329affe5af800b8581f98b71e948fb"
 
